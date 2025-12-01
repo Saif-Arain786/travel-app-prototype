@@ -1,0 +1,5 @@
+{
+  "name": "Travel App",
+  "description": "A modern, mobile-first travel booking application designed to provide a seamless experience for planning and managing trips. Users can browse destinations, select origins, book dates, and handle payments within a clean and intuitive interface.",
+  "requestFramePermissions": []
+}
